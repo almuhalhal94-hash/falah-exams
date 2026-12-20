@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اختبار مراجعة الوقفة التقويمية ٣ (أولًا–رابعًا) · اللغة العربية · الصف الرابع</title>
+<meta name="claude:search" content="اختبار تفاعلي يصحح نفسه للصف الرابع لغة عربية، مراجعة الوقفة التقويمية ٣ من أولًا إلى رابعًا: الاستماع، التعبير الكتابي، التنوين بالفتح، خط النسخ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Baloo+Bhaijaan+2:wght@600;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f4ec,#0f1a14);--card:light-dark(#ffffff,#16241c);--ink:light-dark(#141a33,#eef1ff);--mute:light-dark(#5b6386,#a4acd0);
+--blue:#1d6a44;--blue2:light-dark(#e2f1e8,#1d3a2c);--coral:#c97a1c;--line:light-dark(#e2ddcc,#2b3d32);
+--ok:light-dark(#127a4a,#3fd08c);--okbg:light-dark(#e3f7ec,#12352a);--bad:light-dark(#c62c3c,#ff7c88);--badbg:light-dark(#fdebed,#3a1820)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Baloo Bhaijaan 2",Tajawal,sans-serif;line-height:1.1;margin:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+
+/* header */
+header{background:var(--blue);color:#fff;padding:26px 0 70px;position:relative;overflow:hidden}
+header .wrap{position:relative;z-index:1}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.meta span{background:rgba(255,255,255,.16);border-radius:99px;padding:4px 14px;font-size:14px;font-weight:500}
+header h1{font-size:clamp(32px,7vw,50px)}
+header p{margin:10px 0 0;opacity:.9;max-width:34em}
+.deco{position:absolute;inset:0;pointer-events:none;font-family:"Baloo Bhaijaan 2";font-weight:800;color:rgba(255,255,255,.08)}
+.deco b{position:absolute;font-size:120px;line-height:1}
+#snd{margin-inline-start:auto;background:rgba(255,255,255,.22);border:0;border-radius:99px;color:#fff;padding:4px 14px;font-size:14px;min-height:32px}
+
+/* start */
+.start{margin-top:-46px;position:relative;z-index:2}
+.panel{background:var(--card);border-radius:22px;padding:22px;box-shadow:0 10px 30px rgba(20,30,90,.12);border:1px solid var(--line)}
+.panel label{font-weight:700;display:block;margin-bottom:8px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row input{flex:1 1 220px}
+input[type=text],input.num{border:2px solid var(--line);background:var(--bg);border-radius:14px;padding:10px 14px;font-size:18px;min-height:48px}
+input:focus{border-color:var(--blue);outline:none}
+.btn{border:0;border-radius:14px;padding:10px 24px;min-height:48px;font-weight:800;background:var(--coral);color:#fff;font-size:18px;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:var(--blue2);color:var(--ink)}
+.hint{color:var(--mute);font-size:14px;margin:10px 0 0}
+.err{color:var(--bad);font-size:15px;margin:8px 0 0;min-height:1em}
+
+/* progress */
+.prog{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px}
+.prog .bar{height:10px;background:var(--blue2);border-radius:99px;overflow:hidden}
+.prog .fill{height:100%;width:0;background:var(--coral);border-radius:99px;transition:width .4s}
+.prog .txt{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);margin-bottom:6px;font-weight:500}
+
+/* questions */
+.q{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;margin:16px 0;animation:up .5s both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.qh{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+.qn{flex:none;width:38px;height:38px;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800}
+.qt{font-weight:700;font-size:19px;padding-top:4px}
+.qtype{display:block;font-size:13px;color:var(--mute);font-weight:500}
+.expr{font-size:26px;font-weight:800;text-align:center;margin:4px 0 14px;letter-spacing:.5px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
+.opt{border:2px solid var(--line);background:var(--bg);border-radius:16px;padding:10px 12px;min-height:52px;font-size:20px;font-weight:700;transition:border-color .15s,background .15s,transform .15s}
+.opt:hover{border-color:var(--blue)}
+.opt.on{border-color:var(--blue);background:var(--blue);color:#fff;transform:translateY(-2px)}
+.numrow{display:flex;align-items:center;gap:10px;justify-content:center;flex-wrap:wrap}
+input.num{width:170px;text-align:center;font-size:24px;font-weight:800}
+.unit{font-weight:700;font-size:20px}
+
+/* order */
+.slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.slot{border:2px dashed var(--line);border-radius:14px;min-height:56px;display:grid;place-items:center;font-size:19px;font-weight:800;position:relative;background:transparent}
+.slot small{position:absolute;top:2px;right:8px;font-size:12px;color:var(--mute);font-weight:500}
+.slot.full{border-style:solid;border-color:var(--blue);background:var(--blue2)}
+.pool{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:52px}
+.chip{border:2px solid var(--line);background:var(--bg);border-radius:14px;padding:8px 18px;min-height:48px;font-size:20px;font-weight:800}
+.arrowlbl{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-bottom:4px}
+
+/* match */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.match .col{display:grid;gap:10px}
+.mi{border:2px solid var(--line);background:var(--bg);border-radius:14px;min-height:52px;font-size:19px;font-weight:800;position:relative;padding:6px 10px}
+.mi.sel{border-color:var(--coral);box-shadow:0 0 0 3px color-mix(in srgb,var(--coral) 30%,transparent)}
+.mi[data-c]{color:#fff;border-color:transparent}
+.mi[data-c="0"]{background:#2a45d6}.mi[data-c="1"]{background:#d2427a}.mi[data-c="2"]{background:#0f8f8a}.mi[data-c="3"]{background:#b86b00}
+.colh{font-size:13px;color:var(--mute);text-align:center}
+
+
+/* pick (فعل/فاعل) */
+.roles{display:flex;gap:8px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+.role{border:2px solid var(--line);background:var(--bg);border-radius:99px;padding:6px 18px;min-height:44px;font-weight:800;font-size:17px}
+.role[data-r=f].on{background:var(--blue);border-color:var(--blue);color:#fff}
+.role[data-r=a].on{background:var(--coral);border-color:var(--coral);color:#fff}
+.sent{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:14px;background:var(--bg);border-radius:18px}
+.w{border:2px solid transparent;background:var(--card);border-radius:14px;padding:6px 14px 18px;min-height:64px;font-size:26px;font-weight:800;position:relative;transition:transform .15s,background .15s}
+.w:hover{border-color:var(--line)}
+.w small{position:absolute;bottom:2px;inset-inline:0;font-size:12px;font-weight:700;opacity:0}
+.w[data-l=f]{background:var(--blue);color:#fff;transform:translateY(-3px)}
+.w[data-l=a]{background:var(--coral);color:#fff;transform:translateY(-3px)}
+.w[data-l] small{opacity:1}
+.w.right{outline:3px solid var(--ok);outline-offset:2px}.w.wrong{outline:3px dashed var(--bad);outline-offset:2px}
+/* cls (ماض/مضارع) */
+.cls{display:grid;gap:10px}
+.clsrow{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;background:var(--bg);border-radius:16px;padding:8px 12px}
+.cw{font-size:22px;font-weight:800}
+.cb{border:2px solid var(--line);background:var(--card);border-radius:12px;min-height:46px;padding:4px 16px;font-weight:800;font-size:17px}
+.cb.on[data-n="0"]{background:#0f8f8a;border-color:#0f8f8a;color:#fff}
+.cb.on[data-n="1"]{background:#b86b00;border-color:#b86b00;color:#fff}
+.cb.right{box-shadow:0 0 0 3px var(--ok)}.cb.wrong{box-shadow:0 0 0 3px var(--bad);text-decoration:line-through}
+.blank{display:inline-block;min-width:4.5em;border-bottom:3px dashed var(--coral);color:var(--coral);transition:color .2s}
+.blank.fill{border-bottom-style:solid;color:var(--blue);animation:pop .35s both}
+.expr{font-size:30px}
+
+.pre{background:var(--blue);color:#fff;border-radius:22px;padding:18px 20px;margin:26px 0 6px}
+.pre h3{font-size:22px;margin-bottom:10px}
+.para{font-size:21px;line-height:2.1;margin:0;background:rgba(255,255,255,.1);border-radius:14px;padding:12px 14px}
+.poem{display:grid;gap:6px}
+.bt{display:grid;grid-template-columns:28px 1fr 1fr;gap:10px;align-items:center;background:rgba(255,255,255,.1);border-radius:12px;padding:8px 10px;font-family:"Amiri",serif;font-size:21px;font-weight:700}
+.bt i{font-style:normal;font-family:Tajawal;font-size:14px;opacity:.75}
+.bt span:last-child{text-align:left}
+@media(max-width:480px){.bt{grid-template-columns:22px 1fr}.bt span:last-child{grid-column:2;text-align:left}}
+.slot{font-size:16px;padding:16px 4px 6px;text-align:center;line-height:1.3}.chip{font-size:17px}
+
+.story{margin-top:12px}.story summary{cursor:pointer;font-weight:700;padding:6px 0}
+textarea.wc{width:100%;box-sizing:border-box;font:inherit;font-size:19px;line-height:1.9;border-radius:14px;border:0;padding:12px;background:#fffdf6;color:#222;resize:vertical}
+.wcn{margin:8px 0;font-weight:700}.chk{margin:0;padding-inline-start:22px;line-height:1.9}
+.sec{margin:34px 0 4px;padding:16px 20px;border-radius:20px;background:var(--coral);color:#fff;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.sec b{font-family:"Baloo Bhaijaan 2",Tajawal;font-size:26px}.sec span{opacity:.9}
+canvas.trace{width:100%;height:auto;aspect-ratio:900/260;background:#fffdf6;border-radius:14px;touch-action:none;display:block;cursor:crosshair}
+.credit{margin-top:14px!important;background:rgba(255,255,255,.14);display:inline-block;border-radius:14px;padding:6px 14px;font-weight:700;font-size:15px}
+/* feedback */
+.q.ok{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok)}
+.q.bad{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
+.fb{display:none;margin-top:14px;border-radius:14px;padding:12px 14px;font-size:16px}
+.q.ok .fb{display:block;background:var(--okbg)}
+.q.bad .fb{display:block;background:var(--badbg)}
+.fb b{display:block;font-size:17px}
+.q.ok .fb b{color:var(--ok)}.q.bad .fb b{color:var(--bad)}
+.locked button,.locked input{pointer-events:none}
+.opt.right{border-color:var(--ok);background:var(--okbg);color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg);color:var(--bad);text-decoration:line-through}
+.mark{float:left;font-size:22px;font-weight:800}
+.q.ok .mark{color:var(--ok)}.q.bad .mark{color:var(--bad)}
+
+.submitbar{margin:22px 0 40px;text-align:center}
+.confirm{display:none;margin-top:12px;background:var(--card);border:2px solid var(--coral);border-radius:16px;padding:14px}
+.confirm.show{display:block}
+
+/* result */
+.result{display:none;margin:20px 0}
+.result.show{display:block;animation:up .6s both}
+.res{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+@media(max-width:560px){.res{grid-template-columns:1fr;text-align:center}.ring{margin:0 auto}}
+.ring{position:relative;width:170px;height:170px}
+.ring svg{transform:rotate(-90deg)}
+.ring .bg{stroke:var(--blue2)}.ring .fg{stroke:var(--coral);transition:stroke-dashoffset 1.4s cubic-bezier(.2,.8,.2,1)}
+.ring .sc{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.ring .sc b{font-family:"Baloo Bhaijaan 2";font-size:46px;line-height:1}
+.ring .sc span{font-size:14px;color:var(--mute);display:block}
+.res h2{font-size:clamp(28px,5vw,40px)}
+.res p{margin:8px 0 14px}
+.stats{display:flex;gap:10px;flex-wrap:wrap}
+.stats div{background:var(--bg);border-radius:12px;padding:6px 14px;font-weight:700;font-size:15px}
+.stars{font-size:30px;letter-spacing:4px;color:#f5b400;margin-bottom:6px}
+.stars i{font-style:normal;display:inline-block;animation:pop .5s both}
+.stars i.off{color:var(--line)}
+@keyframes pop{from{transform:scale(0) rotate(-40deg)}}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:20;overflow:hidden}
+.confetti i{position:absolute;top:-20px;width:10px;height:16px;border-radius:3px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+footer{color:var(--mute);font-size:13px;text-align:center;padding:10px 0 30px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="deco" aria-hidden="true"><b style="top:-14px;left:5%">النخيل</b><b style="bottom:-30px;left:36%;font-size:90px">رُطَب</b><b style="top:18px;left:62%;font-size:70px">✦</b><b style="bottom:-24px;right:4%;font-size:100px">تَمْر</b></div>
+  <div class="wrap">
+    <div class="meta"><span>اللغة العربية</span><span>الصف الرابع</span><span>مراجعة الوقفة التقويمية ٣</span><span>٦٦ سؤالًا</span><button id="snd" aria-pressed="true">الصوت: مفعّل</button></div>
+    <h1>مراجعة الوقفة التقويمية ٣: من أولًا إلى رابعًا</h1>
+    <p>أربعة أقسام: الاستماع، التعبير الكتابي، الإملاء، والخط. حُلّ الأسئلة ثم اضغط «تسليم الإجابات» لتظهر درجتك وتصحيح كل سؤال مع الشرح.</p>
+    <p class="credit">عمل الطالب: راشد فلاح طايل · إشراف الأستاذ: عبدالله سنان الجياش</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="start" id="start">
+    <div class="panel">
+      <label for="name">اسم الطالب</label>
+      <div class="row">
+        <input type="text" id="name" autocomplete="name" placeholder="اكتب اسمك هنا">
+        <button class="btn" id="go">ابدأ الاختبار</button>
+      </div>
+      <p class="err" id="nameErr"></p>
+      <p class="hint">الأقسام: أولًا الاستماع، ثانيًا التعبير الكتابي، ثالثًا الإملاء (التنوين بالفتح)، رابعًا الخط. ركن المحاكاة وركن الكتابة تدريب بلا درجة. يمكنك إعادة المحاولة بعد التسليم.</p>
+    </div>
+  </section>
+
+  <section id="exam" hidden>
+    <div class="prog"><div class="txt"><span id="who"></span><span id="cnt"></span></div><div class="bar"><div class="fill" id="fill"></div></div></div>
+    <div id="result" class="result"></div>
+    <div id="qs"></div>
+    <div class="submitbar">
+      <button class="btn" id="submit">تسليم الإجابات</button>
+      <div class="confirm" id="confirm">
+        <p id="confirmTxt" style="margin:0 0 10px;font-weight:700"></p>
+        <div class="row" style="justify-content:center"><button class="btn" id="yes">نعم، سلّم</button><button class="btn ghost" id="no">أكمل الإجابة</button></div>
+      </div>
+      <button class="btn ghost" id="retry" hidden>إعادة المحاولة</button>
+    </div>
+  </section>
+</main>
+<footer>عمل الطالب: راشد فلاح طايل · إشراف الأستاذ: عبدالله سنان الجياش<br>اختبار تفاعلي يصحّح نفسه · اللغة العربية · الصف الرابع</footer>
+
+<script>
+{
+const AR='٠١٢٣٤٥٦٧٨٩';
+const ar=v=>String(v).replace(/\d/g,d=>AR[d]).replace(/\./g,'٫');
+const norm=s=>String(s).trim().replace(/[٠-٩]/g,d=>AR.indexOf(d)).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٫,،]/g,'.').replace(/\s/g,'');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const $=id=>document.getElementById(id);
+
+const Q=[
+{sec:`<b>أولًا: الاستماع</b><span>قصة «النحلة والنملة»</span>`,pre:`<h3>أستمع إلى قصة «النَّحْلَةُ وَالنَّمْلَةُ» ثم أجيب</h3><p style="margin:0 0 10px">اضغط «استمع» وأنصت جيدًا، وفي الاختبار يقرؤها المعلم. نصيحة: اقرأ الأسئلة أولًا، وانتبه للشخصيات والزمان والمكان وترتيب الأحداث.</p><div class="row" style="justify-content:center;gap:10px"><button class="btn tts" type="button">استمع للقصة</button><button class="btn ghost ttsx" type="button">إيقاف</button></div><details class="story"><summary>اعرض نص القصة (للتدريب)</summary><p class="para" id="storytxt">كَانَتْ نَحْلَةٌ صَغِيرَةٌ تَطِيرُ كُلَّ صَبَاحٍ بَيْنَ الأَزْهَارِ لِتَجْمَعَ الرَّحِيقَ. وَفِي يَوْمٍ مُمْطِرٍ، رَأَتْ نَمْلَةً تَكَادُ تَغْرَقُ فِي بِرْكَةٍ صَغِيرَةٍ، فَأَلْقَتْ إِلَيْهَا وَرَقَةَ شَجَرٍ، فَصَعِدَتِ النَّمْلَةُ عَلَيْهَا وَنَجَتْ. وَبَعْدَ أَيَّامٍ، حَاوَلَ طَائِرٌ أَنْ يَصْطَادَ النَّحْلَةَ وَهِيَ تَشْرَبُ مِنَ الجَدْوَلِ، فَقَرَصَتْهُ النَّمْلَةُ فِي قَدَمِهِ، فَطَارَ بَعِيدًا، وَشَكَرَتِ النَّحْلَةُ صَدِيقَتَهَا الوَفِيَّةَ.</p></details>`,t:'mc',k:'الاستماع · س١',q:'كانت النحلة تطير بين الأزهار لتجمع:',opts:['الماء','الرحيق','الحبوب'],ans:'الرحيق',exp:'في القصة: «تطير كل صباح بين الأزهار لتجمع الرحيق».'},
+{t:'mc',k:'الاستماع',q:'أنقذت النحلة النملة بأن:',opts:['حملتها بجناحيها','ألقت إليها ورقة شجر','نادت أصدقاءها'],ans:'ألقت إليها ورقة شجر',exp:'ألقت إليها ورقة شجر، فصعدت النملة عليها ونجت.'},
+{t:'tf',k:'الاستماع · س٢',q:'كانت النحلة تطير كل مساء بين الأزهار.',ans:'خطأ',exp:'الصواب: كل صباح.'},
+{t:'tf',k:'الاستماع',q:'قرصت النملة الطائر في قدمه.',ans:'صح',exp:'صحيح، فطار الطائر بعيدًا.'},
+{t:'order',k:'الاستماع · س٣',q:'رتّب أحداث القصة حسب وقوعها:',lab:['أولًا','أخيرًا'],ans:['رأت النحلة نملة تكاد تغرق','ألقت النحلة ورقة شجر','حاول طائر أن يصطاد النحلة','قرصت النملة قدم الطائر'],exp:'الغرق ← ورقة الشجر ← الطائر ← قرصة النملة.'},
+{t:'mc',k:'الاستماع · س٤',q:'لماذا قرصت النملة الطائر؟',opts:['لتنقذ النحلة وتردّ لها الجميل','لأنها كانت جائعة','لتلعب معه'],ans:'لتنقذ النحلة وتردّ لها الجميل',exp:'أرادت أن تحمي النحلة كما أنقذتها النحلة من قبل.'},
+{t:'mc',k:'الاستماع · الزمان',q:'كان الجو يوم كادت النملة تغرق:',opts:['حارًّا','ممطرًا','مثلجًا'],ans:'ممطرًا',exp:'«وفي يوم ممطر…».'},
+{t:'mc',k:'الاستماع · المكان',q:'كادت النملة تغرق في:',opts:['بركة صغيرة','بحر كبير','نهر عميق'],ans:'بركة صغيرة',exp:'«تكاد تغرق في بركة صغيرة».'},
+{t:'mc',k:'الاستماع · المكان',q:'كانت النحلة تشرب من ____ حين حاول الطائر صيدها.',opts:['البركة','الجدول','الزهرة'],ans:'الجدول',exp:'«وهي تشرب من الجدول».'},
+{t:'mc',k:'الاستماع · الشخصيات',q:'شخصيات القصة هي:',opts:['النحلة والنملة والطائر','النحلة والفراشة','النملة والقطة والطائر'],ans:'النحلة والنملة والطائر',exp:'ثلاث شخصيات: النحلة، والنملة، والطائر.'},
+{t:'mc',k:'الاستماع · المعنى',q:'معنى «صديقتها الوفيّة»:',opts:['التي تحفظ الجميل ولا تنساه','التي تطير سريعًا','التي تخاف من المطر'],ans:'التي تحفظ الجميل ولا تنساه',exp:'الوفيّ: يحفظ المعروف ويردّه.'},
+{t:'mc',k:'الاستماع · س٦',q:'أنسب عنوان للقصة:',opts:['جزاء المعروف','الطائر الجائع','يوم ممطر'],ans:'جزاء المعروف',exp:'العنوان قصير ويعبّر عن الفكرة كلها. (في الورقة يُقبل أي عنوان مناسب مثل: «الصديقة الوفية».)'},
+{t:'mc',k:'الاستماع · س٥',q:'أي إجابة كُتب فيها الرأي بطريقة صحيحة؟',opts:['رأيي أن النملة وفيّة؛ لأنها ردّت الجميل للنحلة.','النملة.','أعجبني.'],ans:'رأيي أن النملة وفيّة؛ لأنها ردّت الجميل للنحلة.',exp:'الرأي = «رأيي…» + السبب بعد «لأنّ».'},
+{t:'mc',k:'الاستماع · الدرس',q:'الدرس المستفاد من القصة:',opts:['من يصنع المعروف يجد من يردّه إليه','الطيور أقوى من الحشرات','لا نساعد الغرباء'],ans:'من يصنع المعروف يجد من يردّه إليه',exp:'النحلة ساعدت النملة فساعدتها النملة.'},
+{t:'tf',k:'مهارات الاستماع',q:'قبل الاستماع أقرأ الأسئلة جيدًا لأعرف ما أبحث عنه.',ans:'صح',exp:'هذه أول نصيحة في المراجعة.'},
+{t:'tf',k:'مهارات الاستماع',q:'عند كتابة العنوان أختار جملة طويلة جدًّا.',ans:'خطأ',exp:'العنوان قصير ومعبّر.'},
+{sec:`<b>ثانيًا: التعبير الكتابي</b><span>كتابة قصة</span>`,t:'mc',k:'القصة',q:'القصة هي:',opts:['حكاية فيها شخصيات وأحداث تقع في زمان ومكان','قائمة كلمات بلا ترتيب','رسالة إلى صديق'],ans:'حكاية فيها شخصيات وأحداث تقع في زمان ومكان',exp:'للقصة أركان: الشخصيات، الزمان، المكان، المشكلة، الحل.'},
+{t:'match',k:'أركان القصة',q:'صِل كل ركن من أركان القصة بالسؤال الذي يجيب عنه:',h:['الركن','السؤال'],pairs:[['الشخصيات','مَن؟'],['الزمان','متى؟'],['المكان','أين؟'],['المشكلة (العقدة)','ماذا حدث؟'],['الحل','كيف انتهت؟']],exp:'الشخصيات: من؟ الزمان: متى؟ المكان: أين؟ المشكلة: ماذا حدث؟ الحل: كيف انتهت؟'},
+{t:'order',k:'خطوات كتابة القصة',q:'رتّب أجزاء القصة:',lab:['أولًا','أخيرًا'],ans:['البداية: الشخصيات والزمان والمكان','الوسط: المشكلة','النهاية: الحل'],exp:'البداية ← الوسط (المشكلة) ← النهاية (الحل).'},
+{pre:`<h3>أقرأ القصة الآتية، ثم أستخرج أركانها</h3><p class="para">فِي عَصْرِ يَوْمِ السَّبْتِ، كَانَتْ مَرْيَمُ وَأَخُوهَا سَعْدٌ يَقْرَآنِ القِصَصَ فِي مَكْتَبَةِ الحَيِّ. وَفَجْأَةً انْقَطَعَتِ الكَهْرَبَاءُ، وَأَظْلَمَتِ القَاعَةُ، فَلَمْ يَسْتَطِيعَا إِكْمَالَ القِرَاءَةِ. فَكَّرَتْ مَرْيَمُ قَلِيلًا، ثُمَّ أَسْرَعَتْ إِلَى النَّافِذَةِ الكَبِيرَةِ وَأَزَاحَتْ سَتَائِرَهَا، فَدَخَلَ ضَوْءُ الشَّمْسِ، وَأَكْمَلَ الأَخَوَانِ قِرَاءَتَهُمَا بِسَعَادَةٍ.</p>`,t:'mc',k:'أركان القصة · الشخصيات',q:'شخصيات القصة:',opts:['مريم وأخوها سعد','مريم وأمها','سعد وصديقه'],ans:'مريم وأخوها سعد',exp:'«كانت مريم وأخوها سعد…».'},
+{t:'mc',k:'أركان القصة · الزمان',q:'زمان القصة:',opts:['عصر يوم السبت','صباح يوم الجمعة','ليلة العيد'],ans:'عصر يوم السبت',exp:'«في عصر يوم السبت».'},
+{t:'mc',k:'أركان القصة · المكان',q:'مكان القصة:',opts:['مكتبة الحي','المدرسة','الحديقة'],ans:'مكتبة الحي',exp:'«في مكتبة الحي».'},
+{t:'mc',k:'أركان القصة · المشكلة',q:'المشكلة (العقدة):',opts:['انقطعت الكهرباء وأظلمت القاعة','ضاع كتاب سعد','أُغلقت المكتبة'],ans:'انقطعت الكهرباء وأظلمت القاعة',exp:'فلم يستطيعا إكمال القراءة.'},
+{t:'mc',k:'أركان القصة · الحل',q:'الحل:',opts:['أزاحت مريم ستائر النافذة فدخل ضوء الشمس','عادا إلى البيت','أحضرا مصباحًا'],ans:'أزاحت مريم ستائر النافذة فدخل ضوء الشمس',exp:'فأكمل الأخوان قراءتهما بسعادة.'},
+{t:'cls',k:'أجزاء القصة',q:'حدّد مكان كل جملة في القصة:',c:['البداية','الوسط','النهاية'],w:['كانت مريم وسعد يقرآن في المكتبة','انقطعت الكهرباء وأظلمت القاعة','أزاحت مريم الستائر','أكمل الأخوان قراءتهما بسعادة'],ans:['البداية','الوسط','النهاية','النهاية'],exp:'البداية تعرّفنا بالشخصيات، والوسط فيه المشكلة، والنهاية فيها الحل.'},
+{t:'mc',k:'مثال نورة والقطة',q:'في قصة «نورة والقطة» كانت المشكلة:',opts:['قطة صغيرة ترتجف من البرد','نورة ضلّت الطريق','المطر أفسد ملابس نورة'],ans:'قطة صغيرة ترتجف من البرد',exp:'والحل: حملتاها إلى البيت ودفّأتاها وأطعمتاها.'},
+{t:'mc',k:'علامات الترقيم',q:'نضع في آخر جملة «ما أجملَ الحديقةَ» علامة:',opts:['التعجب','الاستفهام','الفاصلة'],ans:'التعجب',exp:'التعجب (!) بعد جملة فيها دهشة وإعجاب.'},
+{t:'mc',k:'علامات الترقيم',q:'نضع في آخر جملة «هل قرأتَ القصةَ» علامة:',opts:['الاستفهام','النقطة','التعجب'],ans:'الاستفهام',exp:'الاستفهام (؟) بعد السؤال.'},
+{t:'mc',k:'علامات الترقيم',q:'النقطة (.) توضع:',opts:['في نهاية الجملة التي تمّ معناها','بعد السؤال','بين كل كلمتين'],ans:'في نهاية الجملة التي تمّ معناها',exp:'النقطة في آخر الجملة التامة.'},
+{t:'mc',k:'علامات الترقيم',q:'الفاصلة (،) توضع:',opts:['بين الجمل المتتابعة في الكلام','في آخر القصة فقط','بعد التعجب'],ans:'بين الجمل المتتابعة في الكلام',exp:'مثل: «انقطعت الكهرباء، وأظلمت القاعة».'},
+{t:'tf',k:'كتابة القصة',q:'أبدأ القصة بالحل، ثم أذكر المشكلة في آخرها.',ans:'خطأ',exp:'الترتيب: البداية، ثم المشكلة، ثم الحل.'},
+{pre:`<h3>ركن الكتابة (تدريب بلا درجة)</h3><p style="margin:0 0 8px">اكتب قصة في حدود ٨٠ كلمة تبدأ بـ: «صَبَاحَ يَوْمِ الجُمُعَةِ خَرَجَ عَلِيٌّ مَعَ أُسْرَتِهِ إِلَى الحَدِيقَةِ العَامَّةِ…»</p><textarea class="wc" rows="7" placeholder="صباح يوم الجمعة خرج علي مع أسرته إلى الحديقة العامة…"></textarea><p class="wcn">عدد الكلمات: ٠ من ٨٠</p><ul class="chk"><li>ذكرت الشخصيات والزمان والمكان</li><li>في الوسط مشكلة واضحة</li><li>في النهاية حل للمشكلة</li><li>استعملت علامات الترقيم: ، . ! ؟</li></ul>`,t:'mc',k:'قصة علي في الحديقة',q:'أي جملة تصلح «مشكلة» لقصة علي في الحديقة؟',opts:['رأى عصفورًا صغيرًا سقط من عشّه','جلس علي على الكرسي','كانت الحديقة جميلة'],ans:'رأى عصفورًا صغيرًا سقط من عشّه',exp:'المشكلة حدث يحتاج إلى حل، والحل مثلًا: أعاده بمساعدة أبيه إلى عشّه.'},
+{sec:`<b>ثالثًا: الإملاء</b><span>التنوين بالفتح</span>`,t:'mc',k:'قاعدة التنوين بالفتح',q:'عند التنوين بالفتح نزيد ألفًا في آخر الكلمة، إلا إذا انتهت بـ:',opts:['التاء المربوطة (ة)','الراء','الميم'],ans:'التاء المربوطة (ة)',exp:'نقول: كتابًا، نهرًا، لكن: نخلةً، مدينةً بلا ألف.'},
+{t:'mc',k:'التنوين بالفتح',q:'أكمل: قرأتُ ____ مفيدًا.',expr:'قرأتُ ____ مفيدًا.',blank:1,opts:['كتابًا','كتابً','كتابن'],ans:'كتابًا',exp:'نزيد ألفًا بعد الباء: كتابًا.'},
+{t:'cls',k:'أصنّف الكلمات',q:'عند تنوينها بالفتح: هل نزيد ألفًا؟',c:['نزيد ألفًا','بلا ألف'],w:['نَهْر','نَخْلَة','قَلَم','سَمَاء','مَدِينَة','بَاب'],ans:['نزيد ألفًا','بلا ألف','نزيد ألفًا','بلا ألف','بلا ألف','نزيد ألفًا'],exp:'نهرًا، قلمًا، بابًا بألف. نخلةً ومدينةً (تاء مربوطة) وسماءً (همزة بعد ألف) بلا ألف.'},
+{t:'mc',k:'الهمزة بعد ألف المد',q:'الكلمة المنتهية بهمزة بعد ألف مد، مثل «صفاء»، تُكتب منونة بالفتح:',opts:['صفاءً','صفاءًا','صفائًا'],ans:'صفاءً',exp:'لا نزيد ألفًا حتى لا تجتمع ألفان: صفاءً، شفاءً، بكاءً.'},
+{t:'mc',k:'أختار الصواب',q:'اختر الكتابة الصحيحة:',opts:['دعاءً','دعاءًا'],ans:'دعاءً',exp:'همزة بعد ألف مد: لا نزيد ألفًا.'},
+{t:'mc',k:'أختار الصواب',q:'اختر الكتابة الصحيحة:',opts:['وردةً','وردةًا'],ans:'وردةً',exp:'التاء المربوطة لا تُزاد بعدها ألف.'},
+{t:'mc',k:'أختار الصواب',q:'اختر الكتابة الصحيحة:',opts:['سوءًا','سوئًا'],ans:'سوءًا',exp:'الواو لا تتصل بما بعدها، فتُكتب الهمزة على السطر ثم الألف.'},
+{t:'mc',k:'أختار الصواب',q:'اختر الكتابة الصحيحة:',opts:['نجمًا','نجمً'],ans:'نجمًا',exp:'نزيد ألفًا: نجمًا.'},
+{t:'mc',k:'أكتب منوّنًا',q:'«شمس» منونة بالفتح:',opts:['شمسًا','شمسً','شمسن'],ans:'شمسًا',exp:'نزيد ألفًا: شمسًا.'},
+{t:'mc',k:'أكتب منوّنًا',q:'«رسالة» منونة بالفتح:',opts:['رسالةً','رسالةًا','رسالتًا'],ans:'رسالةً',exp:'تاء مربوطة: بلا ألف.'},
+{t:'mc',k:'الهمزة بعد ساكن يتصل',q:'«بُطْء» منونة بالفتح:',opts:['بطئًا','بطءًا','بطءً'],ans:'بطئًا',exp:'الطاء تتصل بما بعدها، فتُكتب الهمزة على نبرة ثم ألف: بطئًا.'},
+{t:'mc',k:'أكتب منوّنًا',q:'«غذاء» منونة بالفتح:',opts:['غذاءً','غذاءًا','غذائًا'],ans:'غذاءً',exp:'همزة بعد ألف مد: غذاءً.'},
+{t:'mc',k:'الهمزة بعد ساكن يتصل',q:'«مِلْء» منونة بالفتح:',opts:['ملئًا','ملءًا','ملءً'],ans:'ملئًا',exp:'اللام تتصل بما بعدها: ملئًا (على نبرة + ألف).'},
+{t:'mc',k:'الهمزة بعد ساكن لا يتصل',q:'«بَدْء» منونة بالفتح:',opts:['بدءًا','بدئًا','بدءً'],ans:'بدءًا',exp:'الدال لا تتصل بما بعدها: همزة على السطر ثم ألف.'},
+{t:'mc',k:'الحروف التي لا تتصل',q:'الحروف التي لا تتصل بما بعدها:',opts:['ا – د – ذ – ر – ز – و','ب – ت – ث – ج – ح – خ','س – ش – ص – ض – ط – ظ'],ans:'ا – د – ذ – ر – ز – و',exp:'ستة أحرف: ا، د، ذ، ر، ز، و.'},
+{t:'mc',k:'أعلّل',q:'لماذا كُتبت «جُزْءًا» والهمزة على السطر؟',opts:['لأن الزاي لا تتصل بما بعدها','لأن الكلمة تنتهي بتاء مربوطة','لأن قبلها ألف مد'],ans:'لأن الزاي لا تتصل بما بعدها',exp:'الزاي من الحروف الستة التي لا تتصل بما بعدها.'},
+{t:'tf',k:'التنوين بالفتح',q:'في «نَشْئًا» كُتبت الهمزة على نبرة لأن الشين تتصل بما بعدها.',ans:'صح',exp:'نشء ← نشئًا.'},
+{t:'tf',k:'التنوين بالفتح',q:'كلمة «بكاءًا» مكتوبة كتابة صحيحة.',ans:'خطأ',exp:'الصواب: بكاءً، بلا ألف بعد الهمزة.'},
+{t:'tf',k:'التنوين بالفتح',q:'«مدينةً» لا تُزاد بعدها ألف لأنها تنتهي بتاء مربوطة.',ans:'صح',exp:'صحيح.'},
+{t:'mc',k:'أملأ الفراغ',q:'أكمل بالكلمة الصحيحة:',expr:'زُرْنا جَدّي ____ في المزرعة.',blank:1,opts:['يومًا','يومً','يوماًا'],ans:'يومًا',exp:'يوم ← يومًا.'},
+{t:'mc',k:'أملأ الفراغ',q:'أكمل بالكلمة الصحيحة:',expr:'شَرِبْنا ____ طازجًا.',blank:1,opts:['لبنًا','لبنً','لبنةً'],ans:'لبنًا',exp:'لبن ← لبنًا.'},
+{t:'mc',k:'أملأ الفراغ',q:'أكمل بالكلمة الصحيحة:',expr:'حَمَلَتْ أختي ____ مليئةً بالتمر.',blank:1,opts:['سلّةً','سلّةًا','سلّتًا'],ans:'سلّةً',exp:'تاء مربوطة: سلّةً.'},
+{t:'mc',k:'أملأ الفراغ',q:'أكمل بالكلمة الصحيحة:',expr:'تناوَلْنا ____ لذيذًا.',blank:1,opts:['غداءً','غداءًا','غدائًا'],ans:'غداءً',exp:'همزة بعد ألف مد: غداءً.'},
+{pre:`<h3>ركن المحاكاة (تدريب بلا درجة)</h3><p style="margin:0 0 8px">حاكِ العبارة بإصبعك أو بالقلم فوق الخط الباهت، مراعيًا الوضوح والحركات:</p><canvas class="trace" width="900" height="260"></canvas><div class="row" style="justify-content:center;margin-top:8px"><button class="btn ghost trclr" type="button">امسح وأعد</button></div>`,sec:`<b>رابعًا: الخط</b><span>خط النسخ</span>`,t:'mc',k:'خط النسخ',q:'خط النسخ خطٌّ:',opts:['واضح جميل حروفه منتظمة','صعب القراءة حروفه متداخلة','لا يُكتب إلا على الجدران'],ans:'واضح جميل حروفه منتظمة',
+  exp:'خط النسخ خط واضح جميل، حروفه منتظمة، ولهذا تُكتب به الكتب والمصاحف.'},
+{t:'mc',k:'خط النسخ',q:'يُكتب بخط النسخ:',opts:['الكتب والمصاحف','اللوحات المزخرفة فقط','الأرقام الإنجليزية'],ans:'الكتب والمصاحف',
+  exp:'لوضوحه وانتظام حروفه تُكتب به الكتب والمصاحف والصحف.'},
+{t:'tf',k:'خط النسخ',q:'حروف خط النسخ منتظمة وواضحة.',ans:'صح',exp:'صحيح، وهذا سبب انتشاره في الكتب والمصاحف.'},
+{t:'tf',k:'خط النسخ',q:'تستقر كل حروف خط النسخ على السطر، ولا ينزل منها شيء تحته.',ans:'خطأ',
+  exp:'تستقر معظم الحروف على السطر، لكن بعضها ينزل تحته مثل: ر – ز – و – ن – ي – ع.'},
+{t:'mc',k:'خط النسخ',q:'أي مجموعة من الحروف تنزل تحت السطر في خط النسخ؟',opts:['ر – ز – و – ن – ي – ع','ب – ت – ث – د – ذ – ط','ا – ك – ه – ف – ق – م'],ans:'ر – ز – و – ن – ي – ع',
+  exp:'الحروف النازلة تحت السطر في الدرس: ر، ز، و، ن، ي، ع.'},
+{t:'cls',k:'خط النسخ',q:'صنّف كل حرف: هل ينزل تحت السطر أم يستقر عليه؟',c:['ينزل تحته','على السطر'],w:['ر','ب','ز','د','و','ط'],ans:['ينزل تحته','على السطر','ينزل تحته','على السطر','ينزل تحته','على السطر'],
+  exp:'الراء والزاي والواو تنزل تحت السطر، والباء والدال والطاء تستقر عليه.'},
+{t:'cls',k:'خط النسخ',q:'وهذه الحروف (في آخر الكلمة):',c:['ينزل تحته','على السطر'],w:['ن','ا','ع','ك','ي','هـ'],ans:['ينزل تحته','على السطر','ينزل تحته','على السطر','ينزل تحته','على السطر'],
+  exp:'النون والعين والياء تنزل تحت السطر، والألف والكاف والهاء تستقر عليه.'},
+{t:'mc',k:'خط النسخ',q:'عند الكتابة بخط النسخ أحافظ على:',opts:['تناسب أحجام الحروف والمسافات المتساوية بين الكلمات','تكبير بعض الحروف وتصغير بعضها','ترك مسافات مختلفة بين الكلمات'],ans:'تناسب أحجام الحروف والمسافات المتساوية بين الكلمات',
+  exp:'من قواعد خط النسخ: تناسب أحجام الحروف، والمسافات المتساوية بين الكلمات.'},
+{t:'tf',k:'خط النسخ',q:'أضع الحركات والنقاط في مكانها الصحيح عند الكتابة.',ans:'صح',exp:'صحيح، وأكتب بهدوء ونظافة.'},
+{t:'tf',k:'خط النسخ',q:'لا بأس بالشطب والكتابة السريعة في خط النسخ.',ans:'خطأ',exp:'أكتب بهدوء ونظافة دون شطب.'},
+{t:'mc',k:'خط النسخ',q:'في عبارة «العِلْمُ نُورٌ وَضِيَاءٌ» الحرفان اللذان ينزلان تحت السطر هما:',opts:['الراء والواو','اللام والميم','الضاد والألف'],ans:'الراء والواو',
+  exp:'الراء في آخر «نور» والواو في «نور» و«وضياء» تنزلان تحت السطر.'}
+];
+
+let A,V,done,name='';
+const card=(q,i)=>{
+ let body='';
+ if(q.expr) body+=`<div class="expr">${q.blank?q.expr.replace('____',`<span class="blank" id="bl${i}">؟</span>`):q.expr}</div>`;
+ if(q.t==='pick'){body+=`<div class="roles"><button class="role on" data-q="${i}" data-r="f">١ الفعل</button><button class="role" data-q="${i}" data-r="a">٢ الفاعل</button></div><div class="sent">${q.w.map((w,k)=>`<button class="w" data-q="${i}" data-k="${k}">${w}<small></small></button>`).join('')}</div>`}
+ if(q.t==='cls'){body+=`<div class="cls">${q.w.map((w,k)=>`<div class="clsrow"><span class="cw">${w}</span>${(q.c||['ماضٍ','مضارع']).map((v,n)=>`<button class="cb" data-q="${i}" data-k="${k}" data-n="${n}" data-v="${v}">${v}</button>`).join('')}</div>`).join('')}</div>`}
+ if(q.t==='mc'||q.t==='tf'){
+  const o=q.t==='tf'?['صح','خطأ']:(q.fixed?q.opts:V[i]);
+  body+=`<div class="opts">${o.map(v=>`<button class="opt" data-q="${i}" data-v="${esc(v)}">${q.fixed||q.t==='tf'?esc(v):ar(v)}</button>`).join('')}</div>`;
+ }else if(q.t==='num'){
+  body+=`<div class="numrow"><input class="num" inputmode="decimal" dir="ltr" data-q="${i}" aria-label="الإجابة" autocomplete="off">${q.unit?`<span class="unit">${q.unit}</span>`:''}</div>`;
+ }else if(q.t==='order'){
+  body+=`<div class="arrowlbl"><span>${q.lab[0]}</span><span>${q.lab[1]}</span></div><div class="slots" id="sl${i}" style="grid-template-columns:repeat(${q.ans.length},minmax(0,1fr))"></div><div class="pool" id="po${i}"></div>`;
+ }else if(q.t==='match'){
+  body+=`<div class="match"><div class="col"><div class="colh">${q.h[0]}</div>${q.pairs.map((p,j)=>`<button class="mi" data-q="${i}" data-s="L" data-j="${j}">${ar(p[0])}</button>`).join('')}</div><div class="col"><div class="colh">${q.h[1]}</div>${V[i].map(j=>`<button class="mi" data-q="${i}" data-s="R" data-j="${j}">${ar(q.pairs[j][1])}</button>`).join('')}</div></div>`;
+ }
+ return (q.sec?`<div class="sec">${q.sec}</div>`:'')+(q.pre?`<section class="pre">${q.pre}</section>`:'')+`<article class="q" id="q${i}" style="animation-delay:${Math.min(i,6)*.05}s"><span class="mark"></span><div class="qh"><div class="qn">${ar(i+1)}</div><div class="qt"><span class="qtype">${q.k}</span>${q.q}</div></div>${body}<div class="fb"></div></article>`;
+};
+
+
+function guide(c){const x=c.getContext('2d');x.clearRect(0,0,c.width,c.height);x.strokeStyle='#d8cfb4';x.lineWidth=2;x.beginPath();x.moveTo(30,170);x.lineTo(870,170);x.stroke();
+ x.fillStyle='rgba(29,106,68,.18)';x.font='700 120px Amiri, serif';x.textAlign='center';x.direction='rtl';x.fillText('العِلْمُ نُورٌ وَضِيَاءٌ',450,165)}
+const trs=()=>document.fonts.ready.then(()=>document.querySelectorAll('canvas.trace').forEach(guide));
+let drw=null;
+document.addEventListener('pointerdown',e=>{const c=e.target.closest('canvas.trace');if(!c)return;c.setPointerCapture(e.pointerId);const r=c.getBoundingClientRect(),k=c.width/r.width;drw={c,x:(e.clientX-r.left)*k,y:(e.clientY-r.top)*k,k,r}});
+document.addEventListener('pointermove',e=>{if(!drw)return;const {c,k,r}=drw,x=(e.clientX-r.left)*k,y=(e.clientY-r.top)*k,g=c.getContext('2d');g.strokeStyle='#14241b';g.lineWidth=7;g.lineCap=g.lineJoin='round';g.beginPath();g.moveTo(drw.x,drw.y);g.lineTo(x,y);g.stroke();drw.x=x;drw.y=y});
+addEventListener('pointerup',()=>drw=null);addEventListener('pointercancel',()=>drw=null);
+function init(){
+ A={};done=false;
+ V=Q.map(q=>q.t==='mc'&&!q.fixed?shuf(q.opts):q.t==='order'?shuf(q.ans):q.t==='match'?shuf(q.pairs.map((_,j)=>j)):null);
+ Q.forEach((q,i)=>{if(q.t==='order')A[i]=[];if(q.t==='match')A[i]={sel:null,p:{}};if(q.t==='pick')A[i]={r:'f',f:null,a:null};if(q.t==='cls')A[i]={}});
+ $('qs').innerHTML=Q.map(card).join('');trs();
+ Q.forEach((q,i)=>{if(q.t==='order')drawOrder(i);if(q.t==='match')drawMatch(i)});
+ $('result').className='result';$('result').innerHTML='';
+ $('submit').hidden=false;$('retry').hidden=true;$('confirm').classList.remove('show');
+ prog();
+}
+function drawOrder(i){
+ const sel=A[i],pool=V[i].filter(v=>!sel.includes(v));
+ $('sl'+i).innerHTML=Q[i].ans.map((_,k)=>k).map(k=>sel[k]!=null?`<button class="slot full" data-q="${i}" data-o="out" data-v="${esc(sel[k])}"><small>${ar(k+1)}</small>${ar(sel[k])}</button>`:`<div class="slot"><small>${ar(k+1)}</small></div>`).join('');
+ $('po'+i).innerHTML=pool.map(v=>`<button class="chip" data-q="${i}" data-o="in" data-v="${esc(v)}">${ar(v)}</button>`).join('')||'<span class="hint">تم الترتيب، اضغط على أي عنصر لإرجاعه</span>';
+}
+function drawPick(i){const a=A[i];
+ document.querySelectorAll(`#q${i} .role`).forEach(r=>r.classList.toggle('on',r.dataset.r===a.r));
+ document.querySelectorAll(`#q${i} .w`).forEach(w=>{const k=+w.dataset.k,l=a.f===k?'f':a.a===k?'a':null;l?w.dataset.l=l:w.removeAttribute('data-l');w.querySelector('small').textContent=l==='f'?'فعل':l==='a'?'فاعل':''})}
+function drawMatch(i){
+ const m=A[i],keys=Object.keys(m.p);
+ document.querySelectorAll(`#q${i} .mi`).forEach(b=>{
+  const j=b.dataset.j,s=b.dataset.s;b.classList.toggle('sel',s==='L'&&m.sel===j);
+  let c=null;
+  if(s==='L'&&m.p[j]!=null)c=keys.indexOf(j);
+  if(s==='R'){const l=keys.find(k=>m.p[k]===j);if(l!=null)c=keys.indexOf(l)}
+  c==null?b.removeAttribute('data-c'):b.dataset.c=c;
+ });
+}
+const answered=i=>{const q=Q[i],a=A[i];
+ if(q.t==='order')return a.length===q.ans.length;
+ if(q.t==='match')return Object.keys(a.p).length===q.pairs.length;
+ if(q.t==='pick')return a.f!=null&&a.a!=null;
+ if(q.t==='cls')return Object.keys(a).length===q.w.length;
+ return a!=null&&a!=='';};
+function prog(){const n=Q.filter((_,i)=>answered(i)).length;
+ $('cnt').textContent=`أُجيب عن ${ar(n)} من ${ar(Q.length)}`;$('fill').style.width=n/Q.length*100+'%';return n}
+
+document.addEventListener('click',e=>{
+ if(e.target.closest('.tts')){const u=new SpeechSynthesisUtterance(document.getElementById('storytxt').textContent);u.lang='ar-SA';u.rate=.85;const v=speechSynthesis.getVoices().find(x=>x.lang&&x.lang.startsWith('ar'));if(v)u.voice=v;else{document.querySelector('.story').open=true}speechSynthesis.cancel();speechSynthesis.speak(u);return}
+ if(e.target.closest('.ttsx')){speechSynthesis.cancel();return}
+ if(e.target.closest('.trclr')){const c=e.target.closest('.pre').querySelector('canvas');guide(c);return}
+ const b=e.target.closest('button');if(!b||done&&b.dataset.q!=null)return;
+ const i=b.dataset.q;
+ if(b.classList.contains('role')){A[i].r=b.dataset.r;drawPick(i)}
+ else if(b.classList.contains('w')){const a=A[i],k=+b.dataset.k,o=a.r==='f'?'a':'f';if(a[a.r]===k)a[a.r]=null;else{if(a[o]===k)a[o]=null;a[a.r]=k;if(a[o]==null)a.r=o}drawPick(i);prog();tick()}
+ else if(b.classList.contains('cb')){A[i][b.dataset.k]=b.dataset.v;b.parentNode.querySelectorAll('.cb').forEach(x=>x.classList.toggle('on',x===b));prog();tick()}
+ else if(b.classList.contains('opt')){A[i]=b.dataset.v;if(Q[i].blank){const s=$('bl'+i);s.textContent=b.dataset.v;s.classList.remove('fill');void s.offsetWidth;s.classList.add('fill')}b.parentNode.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',x===b));prog();tick()}
+ else if(b.dataset.o==='in'){A[i].push(b.dataset.v);drawOrder(i);prog();tick()}
+ else if(b.dataset.o==='out'){A[i]=A[i].filter(v=>v!==b.dataset.v);drawOrder(i);prog()}
+ else if(b.classList.contains('mi')){
+  const m=A[i],j=b.dataset.j;
+  if(b.dataset.s==='L'){if(m.p[j]!=null){delete m.p[j];m.sel=null}else m.sel=m.sel===j?null:j}
+  else{const l=Object.keys(m.p).find(k=>m.p[k]===j);
+   if(l!=null)delete m.p[l];
+   else if(m.sel!=null){m.p[m.sel]=j;m.sel=null;tick()}}
+  drawMatch(i);prog();
+ }
+});
+document.addEventListener('input',e=>{if(e.target.classList.contains('wc')){const n=e.target.value.trim().split(/\s+/).filter(Boolean).length;e.target.nextElementSibling.textContent='عدد الكلمات: '+ar(n)+' من ٨٠'+(n>=80?' ✓':'');return}if(e.target.classList.contains('num')){A[e.target.dataset.q]=e.target.value;prog()}});
+
+function check(i){const q=Q[i],a=A[i];
+ if(q.t==='num'){const n=parseFloat(norm(a||''));return !isNaN(n)&&/^-?\d*\.?\d+$/.test(norm(a||''))&&Math.abs(n-q.ans)<1e-9}
+ if(q.t==='order')return a.length===q.ans.length&&a.every((v,k)=>v===q.ans[k]);
+ if(q.t==='match')return q.pairs.every((_,j)=>m(a,j));
+ if(q.t==='pick')return a.f===q.f&&a.a===q.a;
+ if(q.t==='cls')return q.ans.every((v,k)=>a[k]===v);
+ return a===q.ans;
+ function m(a,j){return a.p[j]===String(j)}}
+
+function grade(){
+ done=true;let score=0;
+ Q.forEach((q,i)=>{
+  const ok=check(i);if(ok)score++;
+  const el=$('q'+i);el.classList.add(ok?'ok':'bad','locked');
+  el.querySelector('.mark').textContent=ok?'✓':'✗';
+  if(q.t==='mc'||q.t==='tf')el.querySelectorAll('.opt').forEach(o=>{if(o.dataset.v===q.ans)o.classList.add('right');else if(o.classList.contains('on'))o.classList.add('wrong')});
+  if(q.t==='num')el.querySelector('input').readOnly=true;
+  if(q.t==='pick')el.querySelectorAll('.w').forEach(w=>{const k=+w.dataset.k,l=w.dataset.l;if(l)w.classList.add((l==='f'&&k===q.f)||(l==='a'&&k===q.a)?'right':'wrong')});
+  if(q.t==='cls')el.querySelectorAll('.cb').forEach(c=>{if(c.dataset.v===q.ans[c.dataset.k])c.classList.add('right');else if(c.classList.contains('on'))c.classList.add('wrong')});
+  let right='';
+  if(q.t==='num')right=ar(q.ans)+(q.unit?' '+q.unit:'');
+  else if(q.t==='order')right=q.ans.join(' ');
+  else if(q.t==='pick')right=`الفعل «${q.w[q.f].replace('.','')}» والفاعل «${q.w[q.a].replace('.','')}»`;
+  else if(q.t==='cls')right=q.w.map((w,k)=>w+': '+q.ans[k]).join('، ');
+  else if(q.t==='mc'&&!q.fixed)right=ar(q.ans);else if(q.t==='mc'||q.t==='tf')right=q.ans;
+  el.querySelector('.fb').innerHTML=`<b>${ok?'إجابة صحيحة، أحسنت':'إجابة غير صحيحة'}${!ok&&right?' — الصحيح: '+right:''}</b>${q.exp}`;
+ });
+ const pct=score/Q.length,stars=Math.round(pct*5);
+ const msg=score===Q.length?['علامة كاملة يا NAME!','ما شاء الله، أتقنت كل الدروس. استمر على هذا التميّز.']:
+  pct>=.8?['أحسنت يا NAME!','مستواك ممتاز، راجع الأسئلة المظلّلة بالأحمر لتصل للعلامة الكاملة.']:
+  pct>=.5?['جيد يا NAME، واصل','فهمت جزءًا كبيرًا. اقرأ شرح الأخطاء أدناه ثم أعد المحاولة.']:
+  ['لا بأس يا NAME، نحاول مرة أخرى','راجع الشرح تحت كل سؤال بهدوء، ثم أعد المحاولة وستتحسن النتيجة.'];
+ const C=2*Math.PI*72;
+ $('result').innerHTML=`<div class="panel res"><div class="ring"><svg width="170" height="170" viewBox="0 0 170 170"><circle class="bg" cx="85" cy="85" r="72" fill="none" stroke-width="16"/><circle class="fg" id="arc" cx="85" cy="85" r="72" fill="none" stroke-width="16" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}"/></svg><div class="sc"><div><b id="sc">${ar(0)}</b><span>من ${ar(Q.length)}</span></div></div></div>
+ <div><div class="stars">${[0,1,2,3,4].map(k=>`<i class="${k<stars?'':'off'}" style="animation-delay:${.6+k*.15}s">★</i>`).join('')}</div><h2></h2><p></p>
+ <div class="stats"><div>صحيحة: ${ar(score)}</div><div>خاطئة: ${ar(Q.length-score)}</div><div>النسبة: ${ar(Math.round(pct*100))}٪</div></div></div></div>`;
+ const h=$('result').querySelector('h2');h.textContent=msg[0].replace('NAME',name);
+ $('result').querySelector('p').textContent=msg[1];
+ $('result').className='result show';
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{$('arc').style.strokeDashoffset=C*(1-pct)}));
+ let n=0;const iv=setInterval(()=>{if(n>=score){clearInterval(iv);return}$('sc').textContent=ar(++n)},1400/Math.max(score,1));
+ $('submit').hidden=true;$('confirm').classList.remove('show');$('retry').hidden=false;
+ window.scrollTo({top:$('exam').offsetTop-10,behavior:'smooth'});
+ chime(pct);if(pct>=.8)confetti();
+}
+
+/* sound: one soft cue per selection (very quiet) and one result cue */
+let snd=true,ac;
+const actx=()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();return ac}catch(e){return null}};
+function tone(f,t0,d,v){const c=actx();if(!c||!snd)return;const o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,c.currentTime+t0);g.gain.linearRampToValueAtTime(v,c.currentTime+t0+.02);g.gain.exponentialRampToValueAtTime(.0001,c.currentTime+t0+d);o.connect(g).connect(c.destination);o.start(c.currentTime+t0);o.stop(c.currentTime+t0+d+.05)}
+function tick(){tone(880+Math.random()*60,0,.08,.025)}
+function chime(p){if(p>=.8){tone(523,0,.6,.06);tone(659,.12,.6,.05);tone(784,.24,.9,.05)}else{tone(440,0,.5,.05);tone(523,.15,.7,.04)}}
+$('snd').onclick=()=>{snd=!snd;$('snd').textContent='الصوت: '+(snd?'مفعّل':'مغلق');$('snd').setAttribute('aria-pressed',snd)};
+
+function confetti(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const d=document.createElement('div');d.className='confetti';
+ d.innerHTML=Array.from({length:60},()=>`<i style="left:${Math.random()*100}%;background:${['#ff6a3d','#2a45d6','#f5b400','#d2427a','#0f8f8a'][Math.floor(Math.random()*5)]};animation-duration:${2+Math.random()*2}s;animation-delay:${Math.random()*.6}s"></i>`).join('');
+ document.body.appendChild(d);setTimeout(()=>d.remove(),5000)}
+
+$('go').onclick=()=>{name=$('name').value.trim();
+ if(!name){$('nameErr').textContent='اكتب اسمك أولًا';$('name').focus();return}
+ $('nameErr').textContent='';$('start').hidden=true;$('exam').hidden=false;$('who').textContent='الطالب: '+name;init();window.scrollTo({top:0});actx()};
+$('name').addEventListener('keydown',e=>{if(e.key==='Enter')$('go').click()});
+$('submit').onclick=()=>{const left=Q.length-prog();
+ if(left>0){$('confirmTxt').textContent=`بقي ${ar(left)} ${left===1?'سؤال':left===2?'سؤالان':'أسئلة'} بلا إجابة. هل تريد التسليم الآن؟`;$('confirm').classList.add('show');$('submit').hidden=true}
+ else grade()};
+$('yes').onclick=grade;
+$('no').onclick=()=>{$('confirm').classList.remove('show');$('submit').hidden=false;const f=Q.findIndex((_,i)=>!answered(i));if(f>=0)$('q'+f).scrollIntoView({behavior:'smooth',block:'center'})};
+$('retry').onclick=()=>{init();window.scrollTo({top:$('exam').offsetTop,behavior:'smooth'})};
+}
+</script>
+</body>
+</html>
